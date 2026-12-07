@@ -14,7 +14,7 @@ import net.minecraft.client.renderer.entity.state.HoldingEntityRenderState;
 import net.minecraft.resources.Identifier;
 import net.minecraft.util.Mth;
 
-/** Renders the user's Blockbench seagull. Tilt and bank in flight come from the shared {@link BirdPose}. */
+/** Renders the Blockbench seagull. Tilt and bank in flight come from the shared {@link BirdPose}. */
 public class SeagullRenderer extends MobRenderer<Seagull, SeagullRenderState, SeagullModel> {
 	private static final Identifier TEXTURE = FabulousBirds.id("textures/entity/seagull.png");
 	/** Body centre height above the feet, blocks. */

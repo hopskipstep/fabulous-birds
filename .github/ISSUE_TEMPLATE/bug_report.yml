@@ -1,0 +1,69 @@
+name: Bug report
+description: Something in Fabulous Birds doesn't work as it should
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug! Please check first whether it has already been reported.
+        Suggestions and feedback are welcome too, in [Discussions](https://github.com/hopskipstep/fabulous-birds/discussions).
+  - type: input
+    id: mod-version
+    attributes:
+      label: Fabulous Birds version
+      placeholder: "1.1.2"
+    validations:
+      required: true
+  - type: input
+    id: minecraft-version
+    attributes:
+      label: Minecraft version
+      placeholder: "26.3"
+    validations:
+      required: true
+  - type: input
+    id: fabric-api-version
+    attributes:
+      label: Fabric API version
+      placeholder: "0.165.0+26.3"
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where does it happen?
+      options:
+        - Singleplayer
+        - On a server
+        - Both
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you see, and what did you expect instead? Screenshots or videos help a lot.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can it be reproduced?
+      description: The steps that lead to the bug, if you know them.
+      placeholder: |
+        1. Go to a beach
+        2. Hold a cooked cod
+        3. ...
+  - type: textarea
+    id: other-mods
+    attributes:
+      label: Other mods
+      description: Which other mods are installed? A list or a screenshot of the mods folder is fine.
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: |
+        Your log file is in `.minecraft/logs/latest.log` (for a crash, also `.minecraft/crash-reports/`).
+        Drag the file in here, or upload it to [mclo.gs](https://mclo.gs) and paste the link.

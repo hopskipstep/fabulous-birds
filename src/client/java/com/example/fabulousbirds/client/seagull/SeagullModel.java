@@ -16,7 +16,7 @@ import org.joml.Quaternionf;
 import org.joml.Vector3f;
 
 /**
- * The seagull, converted from the user's Blockbench model ({@code seagull.bbmodel}, box UV, 32×32):
+ * The seagull, converted from the Blockbench model ({@code seagull.bbmodel}, box UV, 32×32):
  * same boxes and UV offsets; Blockbench (x, y, z) maps to model space (−x, 24 − y, z), which is a half turn about the z
  * axis, so x and y rotations change sign and z rotations don't.
  * <ul>

@@ -15,7 +15,7 @@ import org.joml.Quaternionf;
 import org.joml.Vector3f;
 
 /**
- * The songbird, converted from the user's Blockbench model ({@code bird_variant_0.bbmodel}), with the same
+ * The songbird, converted from the Blockbench model ({@code bird_variant_0.bbmodel}), with the same
  * boxes, positions, rotations and box-UV offsets as its Java export:
  * <ul>
  *   <li>a 4×4×4 body with a beak and a tilted 2×2×2 tuft,</li>

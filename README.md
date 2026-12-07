@@ -30,5 +30,10 @@ Fabulous Birds brings vanilla-friendly birds to Minecraft.
 
 - Certain settings can be turned on or off in the config `fabulousbirds.json`
 
+## Feedback
+
+- Found a bug? Please report it under [Issues](https://github.com/hopskipstep/fabulous-birds/issues) and add your log
+- Suggestions, ideas or just want to say what you think? Head over to [Discussions](https://github.com/hopskipstep/fabulous-birds/discussions)
+- This is a hobby project, so replies may take a while and not every suggestion will make it into the mod
 
 Built with Minecraft 26.3, Fabric Loader 0.19.5, Fabric API 0.165.0+26.3 and Java 25. Licensed under Apache 2.0.
