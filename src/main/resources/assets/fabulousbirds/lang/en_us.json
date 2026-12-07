@@ -1,0 +1,21 @@
+{
+  "entity.fabulousbirds.songbird": "Songbird",
+  "item.fabulousbirds.songbird_spawn_egg": "Songbird Spawn Egg",
+  "subtitles.fabulousbirds.entity.songbird.song": "Songbird sings",
+  "subtitles.fabulousbirds.entity.songbird.chirp": "Songbird chirps",
+  "subtitles.fabulousbirds.entity.songbird.alarm": "Songbird alarm call",
+  "subtitles.fabulousbirds.entity.songbird.hurt": "Songbird hurts",
+  "subtitles.fabulousbirds.entity.songbird.death": "Songbird dies",
+  "subtitles.fabulousbirds.entity.songbird.flap": "Wings flutter",
+  "entity.fabulousbirds.seagull": "Seagull",
+  "item.fabulousbirds.seagull_spawn_egg": "Seagull Spawn Egg",
+  "subtitles.fabulousbirds.entity.seagull.call": "Seagull calls",
+  "subtitles.fabulousbirds.entity.seagull.laugh": "Seagull laughs",
+  "subtitles.fabulousbirds.entity.seagull.trill": "Seagull trills",
+  "subtitles.fabulousbirds.entity.seagull.hurt": "Seagull hurts",
+  "subtitles.fabulousbirds.entity.seagull.death": "Seagull dies",
+  "subtitles.fabulousbirds.entity.seagull.flap": "Wings flap",
+  "tag.item.fabulousbirds.bird_food": "Bird Food",
+  "tag.item.fabulousbirds.seagull_offerings": "Seagull Offerings",
+  "tag.item.fabulousbirds.seagull_wont_steal": "Foods Seagulls Won't Steal"
+}

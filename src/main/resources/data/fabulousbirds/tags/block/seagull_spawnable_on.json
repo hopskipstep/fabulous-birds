@@ -1,0 +1,18 @@
+{
+  "values": [
+    "#minecraft:sand",
+    "minecraft:gravel",
+    "minecraft:suspicious_sand",
+    "minecraft:suspicious_gravel",
+    "minecraft:stone",
+    "minecraft:andesite",
+    "minecraft:diorite",
+    "minecraft:granite",
+    "minecraft:cobblestone",
+    "minecraft:mossy_cobblestone",
+    "minecraft:snow_block",
+    "minecraft:clay",
+    "minecraft:sandstone",
+    "minecraft:red_sandstone"
+  ]
+}

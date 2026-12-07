@@ -1,0 +1,35 @@
+{
+	"schemaVersion": 1,
+	"id": "fabulousbirds",
+	"version": "${version}",
+	"name": "Fabulous Birds",
+	"description": "Vanilla-friendly ambient birds that spawn throughout your world",
+	"authors": [
+		"Licovi"
+	],
+	"contact": {},
+	"license": "Apache-2.0",
+	"icon": "assets/fabulousbirds/fabulous_birds_pack_icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.example.fabulousbirds.FabulousBirds"
+		],
+		"client": [
+			"com.example.fabulousbirds.client.FabulousBirdsClient"
+		]
+	},
+	"mixins": [
+		"fabulousbirds.mixins.json",
+		{
+			"config": "fabulousbirds.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

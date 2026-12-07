@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "fabulousbirds-test",
+  "version": "1.0.0",
+  "name": "Fabulous Birds test",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-gametest": [
+      "com.example.fabulousbirds.test.FlightPhysicsGameTest",
+      "com.example.fabulousbirds.test.FlightBehaviourGameTest",
+      "com.example.fabulousbirds.test.FlockRoutineGameTest",
+      "com.example.fabulousbirds.test.SongbirdGameTest",
+      "com.example.fabulousbirds.test.WallFlightGameTest",
+      "com.example.fabulousbirds.test.TakeoffGameTest",
+      "com.example.fabulousbirds.test.SeedEatingGameTest",
+      "com.example.fabulousbirds.test.SkyFlockGameTest",
+      "com.example.fabulousbirds.test.SeagullGameTest",
+      "com.example.fabulousbirds.test.PerchHeightGameTest",
+      "com.example.fabulousbirds.test.ConfigGameTest",
+      "com.example.fabulousbirds.test.FenceLandingGameTest",
+      "com.example.fabulousbirds.test.TerrainGameTest",
+      "com.example.fabulousbirds.test.StartleGameTest"
+    ],
+    "fabric-client-gametest": ["com.example.fabulousbirds.test.FabulousBirdsClientGameTest"]
+  }
+}

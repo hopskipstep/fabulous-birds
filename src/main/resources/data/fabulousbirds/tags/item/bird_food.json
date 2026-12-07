@@ -1,0 +1,9 @@
+{
+  "values": [
+    "#minecraft:parrot_food",
+    {
+      "id": "#c:seeds",
+      "required": false
+    }
+  ]
+}

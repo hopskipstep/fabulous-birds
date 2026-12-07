@@ -1,0 +1,89 @@
+{
+  "entity.songbird.song": {
+    "subtitle": "subtitles.fabulousbirds.entity.songbird.song",
+    "sounds": [
+      "fabulousbirds:entity/songbird/song1",
+      "fabulousbirds:entity/songbird/song2",
+      "fabulousbirds:entity/songbird/song3",
+      "fabulousbirds:entity/songbird/song4"
+    ]
+  },
+  "entity.songbird.chirp": {
+    "subtitle": "subtitles.fabulousbirds.entity.songbird.chirp",
+    "sounds": [
+      "fabulousbirds:entity/songbird/chirp1",
+      "fabulousbirds:entity/songbird/chirp2",
+      "fabulousbirds:entity/songbird/chirp3"
+    ]
+  },
+  "entity.songbird.alarm": {
+    "subtitle": "subtitles.fabulousbirds.entity.songbird.alarm",
+    "sounds": [
+      "fabulousbirds:entity/songbird/alarm1",
+      "fabulousbirds:entity/songbird/alarm2"
+    ]
+  },
+  "entity.songbird.hurt": {
+    "subtitle": "subtitles.fabulousbirds.entity.songbird.hurt",
+    "sounds": [
+      "fabulousbirds:entity/songbird/hurt1",
+      "fabulousbirds:entity/songbird/hurt2"
+    ]
+  },
+  "entity.songbird.death": {
+    "subtitle": "subtitles.fabulousbirds.entity.songbird.death",
+    "sounds": [
+      "fabulousbirds:entity/songbird/death1"
+    ]
+  },
+  "entity.songbird.flap": {
+    "subtitle": "subtitles.fabulousbirds.entity.songbird.flap",
+    "sounds": [
+      "fabulousbirds:entity/songbird/flap1",
+      "fabulousbirds:entity/songbird/flap2"
+    ]
+  },
+  "entity.seagull.call": {
+    "subtitle": "subtitles.fabulousbirds.entity.seagull.call",
+    "sounds": [
+      "fabulousbirds:entity/seagull/call1",
+      "fabulousbirds:entity/seagull/call2",
+      "fabulousbirds:entity/seagull/call3",
+      "fabulousbirds:entity/seagull/call4"
+    ]
+  },
+  "entity.seagull.laugh": {
+    "subtitle": "subtitles.fabulousbirds.entity.seagull.laugh",
+    "sounds": [
+      "fabulousbirds:entity/seagull/laugh1",
+      "fabulousbirds:entity/seagull/laugh2"
+    ]
+  },
+  "entity.seagull.trill": {
+    "subtitle": "subtitles.fabulousbirds.entity.seagull.trill",
+    "sounds": [
+      "fabulousbirds:entity/seagull/trill1",
+      "fabulousbirds:entity/seagull/trill2"
+    ]
+  },
+  "entity.seagull.hurt": {
+    "subtitle": "subtitles.fabulousbirds.entity.seagull.hurt",
+    "sounds": [
+      "fabulousbirds:entity/seagull/hurt1",
+      "fabulousbirds:entity/seagull/hurt2"
+    ]
+  },
+  "entity.seagull.death": {
+    "subtitle": "subtitles.fabulousbirds.entity.seagull.death",
+    "sounds": [
+      "fabulousbirds:entity/seagull/death1"
+    ]
+  },
+  "entity.seagull.flap": {
+    "subtitle": "subtitles.fabulousbirds.entity.seagull.flap",
+    "sounds": [
+      "fabulousbirds:entity/seagull/flap1",
+      "fabulousbirds:entity/seagull/flap2"
+    ]
+  }
+}
