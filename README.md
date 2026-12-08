@@ -1,25 +1,14 @@
-# Fabulous Birds
+![Fabulous Birds](https://cdn.modrinth.com/data/cached_images/1c08a8b8269c2789d23154303a0c4177ba2f1280.png)
+_Walk through a forest and you'll hear them before you see them, songbirds singing in the treetops. A flock flies from branch to branch, glides down to the ground to feed and bursts back into the air as you come closer._
 
-Fabulous Birds brings vanilla-friendly birds to Minecraft.
+**Fabulous Birds adds songbirds to forests and meadows, seagulls to beaches and shores and makes parrots fly like real birds by having them glide gracefully in the air.**
 
-## Songbirds
+![Songbird: found in wooded biomes, sing songs, like to eat seeds, form huge flocks](https://cdn.modrinth.com/data/cached_images/909fc2351f3915ce7bb482a039be4522053561ec.png)
 
-- Found in forests, plains, meadows, swamps, jungles and cherry groves
-- Have 10 different variants
-- They fly like real birds: they jump into the air, flap and glide and spread their wings to land
-- They rest in on treetops, peck at the ground and go after seeds
-- When one gets startled, the whole flock takes off
-- At dusk they head up into the trees to roost and become silent at night
-- Every so often a big flock appears high in the sky, circling far above the canopy
-
-## Seagulls
-
-- They live at coasts and hunt for fish
-- Keep an eye on your food, now and then one will swoop down and steal it right out of your hand
+![Seagull: found on coasts, hunts fish, likes to steal food](https://cdn.modrinth.com/data/cached_images/e9f1cb6e6a431fe01045c8ba7be5e8ce82595f6b.png)
 
 ## Parrots
-
-- Parrots have their flight behavior reworked
+- Parrots have their movement reworked and gracefully fly now instead of hovering in the air
 
 ## Installation
 
