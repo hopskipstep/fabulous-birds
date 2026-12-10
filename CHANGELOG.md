@@ -4,6 +4,11 @@ Versions follow [Semantic Versioning](https://semver.org): `MAJOR.MINOR.PATCH`. 
 and improvements to what is already there, a minor release (1.x.0) adds new features, a major release (x.0.0) breaks
 compatibility (worlds, configs or other mods relying on this one). The `+26.3` suffix is the Minecraft version.
 
+## 1.1.2 (Minecraft 26.4)
+
+**Changed**
+- Ported to Minecraft 26.4.
+
 ## 1.1.2 (Minecraft 26.3)
 
 **Fixed**
