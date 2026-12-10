@@ -144,8 +144,8 @@ public final class BirdVisualState {
 		float pitchTarget = 0;
 		if (airborne) {
 			double g = serverGravity > 0 ? serverGravity : 0.0245;
-			bankTarget = (float) Mth.clamp(Math.toDegrees(Math.atan(vh * this.omega / g)), -maxBank, maxBank);
-			pitchTarget = (float) Mth.clamp(Math.toDegrees(Math.atan2(this.fvy, Math.max(vh, 0.02))), -maxPitch, maxPitch);
+			bankTarget = (float) Math.clamp(Math.toDegrees(Math.atan(vh * this.omega / g)), -maxBank, maxBank);
+			pitchTarget = (float) Math.clamp(Math.toDegrees(Math.atan2(this.fvy, Math.max(vh, 0.02))), -maxPitch, maxPitch);
 		}
 		float w = (float) cfg.springOmega;
 		float aBank = w * w * (bankTarget - this.bank) - 2 * w * this.bankVel;

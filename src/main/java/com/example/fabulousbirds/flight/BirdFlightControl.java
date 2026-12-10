@@ -640,7 +640,7 @@ public class BirdFlightControl extends MoveControl<Mob> {
 	private void turnToward(final double headingRad, final float maxDeg) {
 		float want = (float) (headingRad / DEG);
 		float yaw = this.mob.getYRot();
-		float turned = yaw + net.minecraft.util.Mth.clamp(net.minecraft.util.Mth.wrapDegrees(want - yaw), -maxDeg, maxDeg);
+		float turned = yaw + Math.clamp(net.minecraft.util.Mth.wrapDegrees(want - yaw), -maxDeg, maxDeg);
 		this.mob.setYRot(turned);
 		this.mob.yBodyRot = turned;
 		this.mob.setYHeadRot(turned);

@@ -5,12 +5,13 @@ import com.example.fabulousbirds.FabulousBird;
 import com.example.fabulousbirds.ai.BirdBrain;
 import com.example.fabulousbirds.flight.BirdFlightControl;
 import com.mojang.brigadier.CommandDispatcher;
-import com.mojang.brigadier.arguments.BoolArgumentType;
-import com.mojang.brigadier.arguments.IntegerArgumentType;
 import com.mojang.brigadier.context.CommandContext;
 import com.mojang.brigadier.exceptions.CommandSyntaxException;
 import java.nio.file.Path;
 import net.minecraft.commands.CommandSourceStack;
+import net.minecraft.commands.CommandPermissionLevels;
+import net.minecraft.commands.arguments.BooleanArgument;
+import net.minecraft.commands.arguments.IntegerArgument;
 import net.minecraft.commands.Commands;
 import net.minecraft.commands.arguments.EntityArgument;
 import net.minecraft.network.chat.Component;
@@ -27,7 +28,7 @@ public final class BirdCommands {
 
 	public static void register(final CommandDispatcher<CommandSourceStack> dispatcher) {
 		dispatcher.register(Commands.literal("fabulousbirds")
-			.requires(Commands.hasPermission(Commands.LEVEL_GAMEMASTERS))
+			.requires(Commands.hasPermission(CommandPermissionLevels.LEVEL_GAMEMASTERS))
 			.then(Commands.literal("reload").executes(ctx -> {
 				FabulousBirdsConfig.load();
 				ctx.getSource().sendSuccess(() -> Component.literal("Fabulous Birds config reloaded"), true);
@@ -51,9 +52,9 @@ public final class BirdCommands {
 				.then(Commands.literal("paths").executes(BirdCommands::paths))
 				.then(Commands.argument("targets", EntityArgument.entities()).executes(BirdCommands::debug)))
 			.then(Commands.literal("probe").then(Commands.argument("targets", EntityArgument.entities())
-				.then(Commands.argument("ticks", IntegerArgumentType.integer(1, 20 * 60 * 10)).executes(BirdCommands::probe))))
-			.then(Commands.literal("particles").then(Commands.argument("on", BoolArgumentType.bool()).executes(ctx -> {
-				FabulousBirdsConfig.get().debug.particles = BoolArgumentType.getBool(ctx, "on");
+				.then(Commands.argument("ticks", IntegerArgument.integer(1, 20 * 60 * 10)).executes(BirdCommands::probe))))
+			.then(Commands.literal("particles").then(Commands.argument("on", BooleanArgument.bool()).executes(ctx -> {
+				FabulousBirdsConfig.get().debug.particles = BooleanArgument.getBool(ctx, "on");
 				ctx.getSource().sendSuccess(() -> Component.literal("Debug particles " + (FabulousBirdsConfig.get().debug.particles ? "on" : "off")), false);
 				return 1;
 			}))));
@@ -101,7 +102,7 @@ public final class BirdCommands {
 	}
 
 	private static int probe(final CommandContext<CommandSourceStack> ctx) throws CommandSyntaxException {
-		int ticks = IntegerArgumentType.getInteger(ctx, "ticks");
+		int ticks = IntegerArgument.getInteger(ctx, "ticks");
 		Path dir = ctx.getSource().getServer().getServerDirectory().resolve("fabulousbirds-probe");
 		int n = 0;
 		for (Entity e : EntityArgument.getEntities(ctx, "targets")) {

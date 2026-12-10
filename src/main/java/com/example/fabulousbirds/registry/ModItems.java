@@ -18,10 +18,10 @@ public final class ModItems {
 	private static final ResourceKey<Item> SONGBIRD_SPAWN_EGG_KEY = ResourceKey.create(Registries.ITEM, FabulousBirds.id("songbird_spawn_egg"));
 	/** Spawns one songbird of a random variant (the {@code Variant} entity data in the egg's components overrides it). */
 	public static final Item SONGBIRD_SPAWN_EGG = Registry.register(BuiltInRegistries.ITEM, SONGBIRD_SPAWN_EGG_KEY,
-		new SpawnEggItem(new Item.Properties().spawnEgg(ModEntities.SONGBIRD).setId(SONGBIRD_SPAWN_EGG_KEY)));
+		new SpawnEggItem(new Item.Properties().spawns(ModEntities.SONGBIRD).setId(SONGBIRD_SPAWN_EGG_KEY)));
 	private static final ResourceKey<Item> SEAGULL_SPAWN_EGG_KEY = ResourceKey.create(Registries.ITEM, FabulousBirds.id("seagull_spawn_egg"));
 	public static final Item SEAGULL_SPAWN_EGG = Registry.register(BuiltInRegistries.ITEM, SEAGULL_SPAWN_EGG_KEY,
-		new SpawnEggItem(new Item.Properties().spawnEgg(ModEntities.SEAGULL).setId(SEAGULL_SPAWN_EGG_KEY)));
+		new SpawnEggItem(new Item.Properties().spawns(ModEntities.SEAGULL).setId(SEAGULL_SPAWN_EGG_KEY)));
 
 	private ModItems() {
 	}

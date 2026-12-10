@@ -163,7 +163,7 @@ public class SongbirdModel extends EntityModel<SongbirdRenderState> {
 	@Override
 	public void setupAnim(final SongbirdRenderState state) {
 		super.setupAnim(state);
-		float air = Mth.clamp(state.air, 0.0F, 1.0F);
+		float air = Math.clamp(state.air, 0.0F, 1.0F);
 		this.fold(this.rightFeathers, RIGHT_GROUND, RIGHT_FLIGHT, RIGHT_GROUND_SHIFT, air);
 		this.fold(this.leftFeathers, LEFT_GROUND, LEFT_FLIGHT, LEFT_GROUND_SHIFT, air);
 
@@ -186,7 +186,7 @@ public class SongbirdModel extends EntityModel<SongbirdRenderState> {
 			this.body.y -= Math.max(0, hop) * 0.6F;
 			this.tail.xRot = Mth.sin(state.ageInTicks * 0.2F) * 0.08F + hop * 0.15F;
 			// Looking down tips the torso forward; scanning the ground leans it to one side. Legs stay upright.
-			float pitch = Mth.clamp(state.xRot, -15.0F, 55.0F) * 0.9F;
+			float pitch = Math.clamp(state.xRot, -15.0F, 55.0F) * 0.9F;
 			if (state.peck > 0.001F) {
 				pitch = Mth.lerp(state.peck, pitch, peckPitch(state.ageInTicks, state.peckSeed));
 			}

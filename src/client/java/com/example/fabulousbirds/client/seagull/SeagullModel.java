@@ -185,7 +185,7 @@ public class SeagullModel extends EntityModel<SeagullRenderState> {
 	@Override
 	public void setupAnim(final SeagullRenderState state) {
 		super.setupAnim(state);
-		float air = Mth.clamp(state.air, 0.0F, 1.0F);
+		float air = Math.clamp(state.air, 0.0F, 1.0F);
 		BirdPose pose = state.pose;
 		boolean posed = state.flying && pose.active;
 		float dive = posed ? pose.dive : 0;
@@ -198,7 +198,7 @@ public class SeagullModel extends EntityModel<SeagullRenderState> {
 		this.lowerBeak.xRot = state.gape * 0.42F;
 
 		// Head: always upright (never nods forward); on the ground it only turns to look around, in flight it is still.
-		this.head.yRot = Mth.clamp(state.yRot, -70, 70) * DEG * (1 - air);
+		this.head.yRot = Math.clamp(state.yRot, -70, 70) * DEG * (1 - air);
 		this.head.xRot = 0.0F;
 
 		boolean afloat = state.swimming && !state.flying;

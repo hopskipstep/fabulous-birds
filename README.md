@@ -25,4 +25,4 @@ _Walk through a forest and you'll hear them before you see them, songbirds singi
 - Suggestions, ideas or just want to say what you think? Head over to [Discussions](https://github.com/hopskipstep/fabulous-birds/discussions)
 - This is a hobby project, so replies may take a while and not every suggestion will make it into the mod
 
-Built with Minecraft 26.3, Fabric Loader 0.19.5, Fabric API 0.165.0+26.3 and Java 25. Licensed under Apache 2.0.
+Built with Minecraft 26.4, Fabric Loader 0.20.1, Fabric API 0.169.3+26.4 and Java 25. Licensed under Apache 2.0.

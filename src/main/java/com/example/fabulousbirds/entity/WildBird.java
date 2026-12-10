@@ -43,7 +43,7 @@ public abstract class WildBird extends AmbientCreature implements FabulousBird {
 		this.moveControl = new BirdFlightControl(this);
 		this.setPathfindingMalus(PathType.FIRE_IN_NEIGHBOR, -1.0F);
 		this.setPathfindingMalus(PathType.FIRE, -1.0F);
-		this.setPathfindingMalus(PathType.COCOA, -1.0F);
+		this.setPathfindingMalus(PathType.AVOID_IN_AIR, -1.0F);
 	}
 
 	// ------------------------------------------------------------------------------------------------ FabulousBird
@@ -149,7 +149,7 @@ public abstract class WildBird extends AmbientCreature implements FabulousBird {
 	}
 
 	@Override
-	protected void checkFallDamage(final double ya, final boolean onGround, final BlockState onState, final BlockPos pos) {
+	protected void checkFallDamage(final boolean onGround, final BlockState onState, final BlockPos pos) {
 	}
 
 	@Override

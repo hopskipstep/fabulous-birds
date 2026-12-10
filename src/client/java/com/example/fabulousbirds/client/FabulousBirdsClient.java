@@ -15,7 +15,8 @@ import com.example.fabulousbirds.client.songbird.SongbirdRenderer;
 import com.example.fabulousbirds.registry.ModEntities;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
-import net.fabricmc.fabric.api.client.rendering.v1.EntityRendererRegistry;
+import net.minecraft.client.core.registries.BuiltInClientRegistries;
+import net.minecraft.client.renderer.entity.EntityRenderers;
 import net.fabricmc.fabric.api.client.rendering.v1.ModelLayerRegistry;
 import net.fabricmc.fabric.api.client.networking.v1.ClientPlayConnectionEvents;
 import net.fabricmc.fabric.api.client.networking.v1.ClientPlayNetworking;
@@ -26,9 +27,9 @@ public class FabulousBirdsClient implements ClientModInitializer {
 	@Override
 	public void onInitializeClient() {
 		ModelLayerRegistry.registerModelLayer(SongbirdModel.LAYER, SongbirdModel::createBodyLayer);
-		EntityRendererRegistry.register(ModEntities.SONGBIRD, SongbirdRenderer::new);
+		EntityRenderers.register(BuiltInClientRegistries.ENTITY_RENDERER, ModEntities.SONGBIRD, SongbirdRenderer::new);
 		ModelLayerRegistry.registerModelLayer(SeagullModel.LAYER, SeagullModel::createBodyLayer);
-		EntityRendererRegistry.register(ModEntities.SEAGULL, SeagullRenderer::new);
+		EntityRenderers.register(BuiltInClientRegistries.ENTITY_RENDERER, ModEntities.SEAGULL, SeagullRenderer::new);
 		ClientPlayConnectionEvents.JOIN.register((handler, sender, client) -> {
 			BirdVisualState.serverHasMod = false;
 			PathOverlay.reset();
